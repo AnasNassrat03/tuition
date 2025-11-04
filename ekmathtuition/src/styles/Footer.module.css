@@ -1,0 +1,15 @@
+.footer {
+    background-color: #0a192f;
+    color: #e5e7eb;
+    padding: 1.5rem 2rem;
+    text-align: center;
+    font-size: 0.9rem;
+    font-family: 'Segoe UI', sans-serif;
+    margin-top: 4rem;
+  }
+  
+  .container {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  
